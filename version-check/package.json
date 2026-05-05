@@ -1,0 +1,40 @@
+{
+  "name": "@buildmotion/version-check",
+  "version": "18.0.0",
+  "description": "A custom library part of the BuildMotion framework. Use to implement enterprise and CLEAN architecture.",
+  "keywords": [
+    "buildmotion",
+    "Nx",
+    "Angular",
+    "angularlicious",
+    "matt vaughn",
+    "angular architecture",
+    "TypeScript",
+    "version check",
+    "version detection",
+    "single-spa"
+  ],
+  "author": {
+    "name": "Matt Vaughn",
+    "email": "matt.vaughn@buildmotion.com",
+    "url": "https://www.buildmotion.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/buildmotion/buildmotion.git"
+  },
+  "homepage": "https://github.com/buildmotion/buildmotion#readme",
+  "bugs": {
+    "email": "matt.vaughn@buildmotion.com",
+    "url": "https://github.com/buildmotion/buildmotion/issues"
+  },
+  "peerDependencies": {
+    "@angular/common": ">=17.0.0 <19.0.0",
+    "@angular/core": ">=17.0.0 <19.0.0",
+    "guid-typescript": "~1.0.9"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "sideEffects": false
+}

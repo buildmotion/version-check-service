@@ -1,0 +1,52 @@
+{
+  "name": "version-check",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/version-check/src",
+  "prefix": "buildmotion",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/angular:package",
+      "outputs": ["{workspaceRoot}/dist/libs/version-check"],
+      "options": {
+        "project": "libs/version-check/ng-package.json"
+      },
+      "configurations": {
+        "production": {
+          "tsConfig": "libs/version-check/tsconfig.lib.prod.json"
+        },
+        "development": {
+          "tsConfig": "libs/version-check/tsconfig.lib.json"
+        }
+      },
+      "defaultConfiguration": "production"
+    },
+    "test": {
+      "executor": "@nx/jest:jest",
+      "outputs": ["{workspaceRoot}/coverage/libs/version-check"],
+      "options": {
+        "jestConfig": "libs/version-check/jest.config.ts",
+        "passWithNoTests": true
+      }
+    },
+    "lint": {
+      "executor": "@nx/linter:eslint",
+      "options": {
+        "lintFilePatterns": ["libs/version-check/**/*.ts", "libs/version-check/**/*.html"]
+      }
+    },
+    "version": {
+      "executor": "@buildmotion/cli:version-library",
+      "options": {
+        "versionType": "major"
+      }
+    },
+    "publish": {
+      "executor": "@buildmotion/cli:publish-package",
+      "options": {
+        "packageDirectory": "dist/libs/version-check"
+      }
+    }
+  }
+}
